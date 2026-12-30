@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img src="./assets/banner-dark.svg" alt="Ali Armağan, self-taught developer" width="100%">
+    <img src="./assets/banner-dark.svg" alt="Ali Armağan, developer" width="100%">
   </picture>
 </p>
 
-Self-taught developer. I am building a solo business with a small stack of AI agents (Grok Bot). I work on a ThinkPad X390 running Omarchy (Arch Linux, Hyprland). Strengths: fast learning and business development.
+I am building a solo business with a small stack of AI agents (Grok Bot). I work on a ThinkPad X390 running Omarchy (Arch Linux, Hyprland). Strengths: fast learning and business development.
 
 ### Now
 
