@@ -10,7 +10,7 @@ I am building a solo business with a small stack of AI agents (Grok Bot). I work
 
 ### Now
 
-- Building [local-lead-radar](https://github.com/tigin-od/local-lead-radar)
+- Building [local-lead-radar](https://github.com/tigin-od/local-lead-radar): v0.2.0 adds an optional Google cross-check, so gaps Google already fills are dropped
 - Running a solo agent stack
 
 ### Projects
@@ -19,7 +19,7 @@ I am building a solo business with a small stack of AI agents (Grok Bot). I work
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/tigin-od/local-lead-radar">local-lead-radar</a></strong>
-      <p>Python CLI that finds local businesses with incomplete OpenStreetMap listings, tracks them in a CSV pipeline, and drafts outreach with optional Grok.</p>
+      <p>Python CLI that finds local businesses with incomplete OpenStreetMap listings, confirms gaps with an optional Google cross-check (v0.2.0), tracks them in a CSV pipeline, and drafts outreach with optional Grok.</p>
     </td>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/tigin-od/omarchy-kael-armagan-theme">omarchy-kael-armagan-theme</a></strong>
