@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-Self-taught developer without a university degree. I am building a solo business with a small stack of AI agents (Grok Bot). I work on a ThinkPad X390 running Omarchy (Arch Linux, Hyprland). Strengths: fast learning and business development.
+Self-taught developer. I am building a solo business with a small stack of AI agents (Grok Bot). I work on a ThinkPad X390 running Omarchy (Arch Linux, Hyprland). Strengths: fast learning and business development.
 
 ### Now
 
@@ -37,13 +37,13 @@ Self-taught developer without a university degree. I am building a solo business
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Python-050008?style=flat-square&amp;logo=python&amp;logoColor=00f0ff" alt="Python">
-  <img src="https://img.shields.io/badge/Linux-050008?style=flat-square&amp;logo=linux&amp;logoColor=00f0ff" alt="Linux">
-  <img src="https://img.shields.io/badge/Arch-050008?style=flat-square&amp;logo=archlinux&amp;logoColor=b026ff" alt="Arch Linux">
-  <img src="https://img.shields.io/badge/Hyprland-050008?style=flat-square&amp;logo=hyprland&amp;logoColor=00f0ff" alt="Hyprland">
-  <img src="https://img.shields.io/badge/Omarchy-050008?style=flat-square&amp;labelColor=160a1c&amp;color=160a1c" alt="Omarchy">
-  <img src="https://img.shields.io/badge/Git-050008?style=flat-square&amp;logo=git&amp;logoColor=ff0033" alt="Git">
-  <img src="https://img.shields.io/badge/Grok-050008?style=flat-square&amp;labelColor=160a1c&amp;color=160a1c" alt="Grok">
+  <img src="https://img.shields.io/badge/Python-050008?style=flat-square&logo=python&logoColor=00f0ff" alt="Python">
+  <img src="https://img.shields.io/badge/Linux-050008?style=flat-square&logo=linux&logoColor=00f0ff" alt="Linux">
+  <img src="https://img.shields.io/badge/Arch-050008?style=flat-square&logo=archlinux&logoColor=b026ff" alt="Arch Linux">
+  <img src="https://img.shields.io/badge/Hyprland-050008?style=flat-square&logo=hyprland&logoColor=00f0ff" alt="Hyprland">
+  <img src="https://img.shields.io/badge/Omarchy-050008?style=flat-square&labelColor=160a1c&color=160a1c" alt="Omarchy">
+  <img src="https://img.shields.io/badge/Git-050008?style=flat-square&logo=git&logoColor=ff0033" alt="Git">
+  <img src="https://img.shields.io/badge/Grok-050008?style=flat-square&labelColor=160a1c&color=160a1c" alt="Grok">
 </p>
 
 ### Interests
